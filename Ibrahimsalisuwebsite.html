@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ibtak and Son | chemical and allied</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+{
+    margin:25;
+    padding:10;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f4f7fb;
+    color:#333;
+    transition:.4s;
+}
+
+header{
+    background:powder blue (#225cc#245c225ff);
+    color:blue;
+    text-align:center;
+    padding:45px 25px;
+}
+header h1{
+    font-size:35px;
+}
+
+header p{
+    font-size:20px;
+}
+
+nav{
+    background:#111;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    padding:15px;
+}
+
+nav a{
+    color:green;
+    text-decoration:style=text;
+    padding:12px 20px;
+}
+
+nav a:hover{
+    background:#0066cc;
+    border-radius:5px;
+}
+
+.dark-btn{
+    background:#0066cc;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    cursor:pointer;
+    border-radius:20px;
+}
+.hero{
+    background:
+    linear-gradient(rgba(0,102,204,.8),rgba(0,198,255,.8)),
+    
+    url("company.jpg");
+    background-size:cover;
+    background-position:center;
+
+    color:brown;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero h2{
+    font-size:45px;
+}
+
+.hero p{
+    margin:20px;
+}
+
+.hero button{
+    background:white;
+    color:#0066cc;
+    border:style;
+    padding:15px 45px;
+    border-radius:30px;
+    font-weight:bold;
+    cursor:pointer;
+}
+.about{
+    background:bluegreen;
+    margin:40px;
+    padding:40px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 20px #ddd;
+}
+
+.about h2{
+    color:#0066cc;
+}
+.about button{
+    margin-top:20px;
+    padding:12px 30px;
+    background:#0066cc;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+.container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+    padding:40px;
+}
+.card{
+    background:white;
+    width:300px;
+    padding:30px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 20px #ddd;
+    transition:.4s;
+}
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#0066cc;
+    margin-bottom:15px;
+}
+.gallery{
+    text-align:center;
+    padding:40px;
+}   
+.gallery-box{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.gallery img{
+    width:300px;
+    height:200px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.contact{
+    background:white;
+    margin:40px;
+    padding:40px;
+    text-align:center;
+    border-radius:15px;
+}
+
+
+.contact h2{
+    color:#0066cc;
+}
+
+input,textarea{
+
+    width:90%;
+    padding:15px;
+    margin:10px;
+    border:1px solid #ccc;
+    border-radius:8px;
+
+}
+
+.contact button{
+
+    background:#0066cc;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    border-radius:8px;
+    cursor:pointer;
+
+}
+
+footer{
+
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:25px;
+
+}
+
+.whatsapp{
+
+    position:fixed;
+    right:20px;
+    bottom:20px;
+
+    background:#25D366;
+    color:white;
+
+    width:60px;
+    height:60px;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:30px;
+    text-decoration:none;
+
+}
+    
+@media(max-width:700px){
+
+header h1{
+    font-size:32px;
+}
+
+
+.hero h2{
+    font-size:30px;
+}
+
+
+.about,
+.contact{
+    margin:20px;
+}
+
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>Ibtak and Son</h1>
+
+<p>Professional chemical Solutions</p>
+
+</header>
+
+
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+ <a href="#product">product</a>
+
+
+</nav>
+
+
+
+
+<section class="hero">
+
+<h2>Welcome To Ibtak and Son</h2>
+
+<p>production of chemical Solutions</p>
+
+<button onclick="showMessage()">
+Get Started
+</button>
+
+</section>
+
+<section class="about" id="about">
+
+<h2>About Us</h2>
+
+<p>
+
+Ibtak and Son provides a professional company,
+to supply the many substance of chemical to form a production.
+
+</p>
+
+</section>
+
+
+<section id="services">
+
+<h2 style="text-align:center;color:#0066cc;">
+Our Services
+</h2>
+
+<div class="container">
+
+
+<div class="card">
+
+<h3>production</h3>
+
+<p>
+there have many product of custimatic.
+</p
+
+   <h3>
+
+<div class="card">
+
+<h3>manufacturing</h3>
+
+<p>
+manufacture any chemical subsatance to analy many sercice.
+    like
+    <p>liquid soap,body spray,room fresh,varsiline,hypo,izal,dettol,bar soap</p>
+ 
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>thank you</h3>
+
+<p>
+thank you for choosing company .
+</p>
+
+</div>
+
+
+
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+
+<h2>Contact Us</h2>
+
+
+<form onsubmit="sendMessage(event)">
+
+
+<input type="text" id="name" placeholder="Your Name" required>
+
+
+<input type="email" placeholder="Your Email" required>
+
+
+<textarea placeholder="Your Message" rows="5"></textarea>
+
+
+<button type="submit">
+Send Message
+</button>
+
+
+</form>
+
+
+</section>
+
+
+
+
+<footer>
+
+<p>
+© 2026 Ibtak and Son. All Rights Reserved.
+</p>
+
+</footer>
+
+
+
+<a class="whatsapp" href="https://wa.me/2348142497799">
+💬
+</a>
+
+<script>
+
+
+function showMessage(){
+
+alert("Welcome to Ibtak and Son chemical and allied
+}
+
+
+function sendMessage(event){
+
+event.preventDefault();
+
+let name=document.getElementById("name").value;
+
+alert("Thank you "+name+"! Your message has been sent.");
+
+}
+
+</script>
+
+</body>
+
+</html>
